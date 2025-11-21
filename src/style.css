@@ -1,0 +1,217 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10px;
+
+  box-sizing: border-box;
+}
+
+.popup.opened {
+  opacity: 1;
+  visibility: visible;
+}
+
+.overlay.opened {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* popup */
+.popup-btn-close {
+  position: absolute;
+  right: -6rem;
+}
+
+.popup {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 999;
+  visibility: hidden;
+  opacity: 0;
+
+  transition: all 0.3s ease-in-out;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 998;
+
+  background-color: rgb(0, 0, 0, 20%);
+  visibility: hidden;
+  opacity: 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.popup-form-wrapper {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+
+  background-color: rgb(240, 245, 245);
+  border-radius: 3rem;
+
+  width: 580px;
+}
+
+.form-container,
+ul,
+.popup-form-wrapper {
+  width: 50rem;
+  margin: 4rem auto;
+  padding: 4rem;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+
+  background-color: rgb(240, 245, 245);
+  border-radius: 3rem;
+}
+
+h1 {
+  color: rgb(50, 52, 54);
+  font-size: 4rem;
+}
+
+form {
+  width: 100%;
+}
+
+fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  border: none;
+  margin-bottom: 2rem;
+}
+
+input {
+  width: 100%;
+  height: 4rem;
+  font-size: 1.3rem;
+  color: rgb(155, 161, 166);
+  padding: 0 1rem;
+
+  border-radius: 0.5rem;
+  border: 0.5px solid rgb(208, 210, 213);
+}
+
+input::placeholder {
+  color: rgb(155, 161, 166);
+}
+
+input:focus {
+  border: 0.5px solid rgb(142, 147, 156);
+  outline: none;
+}
+
+/* кнопки */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  gap: 1rem;
+}
+
+.add-btn {
+  width: 100%;
+
+  font-size: 1.5rem;
+  color: rgb(255, 255, 255);
+
+  padding: 1rem 2rem;
+  border-radius: 0.5rem;
+  border: 0.5px solid rgb(133, 143, 148);
+  background-color: rgb(134, 150, 160);
+}
+
+.add-btn:hover {
+  border: 0.5px solid rgb(133, 143, 148);
+  background-color: rgb(78, 89, 96);
+  cursor: pointer;
+}
+
+.cancel-btn {
+  width: 100%;
+
+  font-size: 1.5rem;
+  color: rgb(50, 52, 54);
+
+  padding: 1rem 1.5rem;
+  border-radius: 0.5rem;
+  border: 0.5px solid rgb(134, 150, 160);
+  background-color: transparent;
+}
+
+.cancel-btn:hover {
+  color: white;
+  border: 0.5px solid rgb(134, 150, 160);
+  background-color: rgb(78, 89, 96);
+  cursor: pointer;
+}
+
+/* Список */
+ul {
+  margin-top: 0;
+
+  background-color: rgb(245, 245, 240);
+  border-radius: 3rem;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+li:not(:last-child) {
+  margin-bottom: 1rem;
+}
+
+li div {
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+span {
+  width: 100%;
+}
+
+/* маркеры */
+ul li::before {
+  content: "";
+  width: 1.5rem;
+  height: 1.5rem;
+  border: 0.2rem solid rgb(78, 89, 96);
+  border-radius: 100%;
+  background-color: transparent;
+}
+
+.form-container_.nomargin {
+  margin-top: 0;
+}

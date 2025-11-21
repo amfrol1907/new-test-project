@@ -1,0 +1,26 @@
+{
+  "name": "new-test-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amfrol1907/new-test-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/amfrol1907/new-test-project/issues"
+  },
+  "homepage": "https://github.com/amfrol1907/new-test-project#readme",
+  "devDependencies": {
+    "vite": "^7.1.12"
+  }
+}
